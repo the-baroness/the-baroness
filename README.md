@@ -8,5 +8,5 @@
     $\color{#A93548}{\textsf{Ი𐑼⠀.⠀⠀i still want people to c+h and bmf though, im very nice plsss}}$ $\color{#A93548}$
 
 <div id=footer align=center>
- <img src=https://files.catbox.moe/okyfr7.png width=10.3% heigh=10.3%>
+ <img src=https://files.catbox.moe/oal0he.gif width=47%>
  </p>
