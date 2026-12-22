@@ -7,6 +7,8 @@
    <p id=desc>$\color{#A93548}{\textsf{im pretty avoidant, i usually sit far away from people and friends,, so sorry⠀⠀.⠀Ი𐑼}}$ $\color{#A93548}$
     $\color{#A93548}{\textsf{Ი𐑼⠀.⠀⠀i still want people to c+h and bmf though, im very nice plsss}}$ $\color{#A93548}$
 
+<a href="https://thevessel.atabook.org/">
+
 <div id=footer align=center>
  <img src=https://files.catbox.moe/oal0he.gif width=2.83%>
  </p>
